@@ -212,7 +212,7 @@ export default function AdminDashboard() {
           </h1>
 
           <p className="rmk-header__subtitle">
-            RMK Hotel &amp; Resort
+            RMK Hotel &amp; Resort — Admin Portal
           </p>
         </div>
 
