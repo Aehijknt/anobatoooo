@@ -124,7 +124,7 @@ export default function StaffDashboard() {
       {/* Header */}
       <div className="rmk-header">
         <div>
-          <h1 className="rmk-header__title">Receptionist</h1>
+          <h1 className="rmk-header__title">Staff Dashboard</h1>
 
           <p className="rmk-header__subtitle">
             RMK Hotel &amp; Resort — Staff Portal
